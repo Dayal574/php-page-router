@@ -3,7 +3,6 @@
   "description": "A lightweight PHP file-based page router with configurable section directories.",
   "type": "library",
   "license": "MIT",
-  "version": "1.0.0",
   "require": {
     "php": "^8.1"
   },
